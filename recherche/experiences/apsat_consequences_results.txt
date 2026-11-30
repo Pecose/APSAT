@@ -1,0 +1,17 @@
+exhaustive 3 variables: 4096 avg peaks [2.329345703125, 1.98828125, 1.98828125] max [4, 4, 4]
+random 4 8 2 1000 average peaks [2.959, 2.424, 2.424] max [8, 4, 4]
+random 4 8 3 1000 average peaks [5.679, 3.879, 3.82] max [8, 4, 4]
+random 8 16 3 300 average peaks [23.95, 17.45, 14.533] max [52, 31, 25]
+random 12 24 3 200 average peaks [111.355, 74.75, 56.205] max [245, 163, 102]
+random 16 32 3 50 average peaks [436.36, 277.1, 191.12] max [1334, 566, 385]
+fan 6 9 frontier peak 13 theoretical 13 residual peak 3 absorbed 3 transitions 64 28 28 ms 0.053 0.081
+fan 11 19 frontier peak 144 theoretical 144 residual peak 3 absorbed 3 transitions 750 58 58 ms 0.166 0.355
+fan 16 29 frontier peak 1597 theoretical 1597 residual peak 3 absorbed 3 transitions 8358 88 88 ms 0.368 0.779
+fan 21 39 frontier peak 17711 theoretical 17711 residual peak 3 absorbed 3 transitions 92732 118 118 ms 0.631 1.584
+fan 26 49 frontier peak 196418 theoretical 196418 residual peak 3 absorbed 3 transitions 635618 148 148 ms 1.124 2.642
+fan 101 199 frontier peak None theoretical 927372692193078999176 residual peak 3 absorbed 3 transitions None 598 598 ms 19.798 124.503
+fan 201 399 frontier peak None theoretical 734544867157818093234908902110449296423351 residual peak 3 absorbed 3 transitions None 1198 1198 ms 98.104 925.859
+comb 10 9 peaks grouped/interleaved 13 2 count 164
+comb 20 19 peaks grouped/interleaved 144 2 count 24960
+comb 30 29 peaks grouped/interleaved 1597 2 count 3799168
+comb 36 35 peaks grouped/interleaved 6765 2 count 77473792
