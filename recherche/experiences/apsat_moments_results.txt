@@ -1,0 +1,22 @@
+exhaustive 3v {0: 1, 1: 139, 2: 1768, 3: 2188} seconds 0.606
+random 4v width3 4 N 500 levels {1: 88, 2: 373, 3: 39} certified <=3 500 mean visits 4.95 seconds 0.039
+random 4v width3 8 N 500 levels {2: 154, 3: 312, 4: 34} certified <=3 466 mean visits 11.99 seconds 0.076
+random 4v width3 12 N 500 levels {2: 4, 3: 215, 4: 262, 5: 19} certified <=3 219 mean visits 20.84 seconds 0.096
+random 4v width3 24 N 500 levels {3: 1, 4: 31, 5: 161, 6: 241, 7: 64, 8: 2} certified <=3 1 mean visits 54.0 seconds 0.122
+repeated 3-event example 4 m 3000 levels 3 visits 7 D digits 5 ms 0.421
+repeated 3-event example 10000 m 3000 levels 3 visits 7 D digits 3014 ms 0.648
+adversarial independent single-bit cubes 4 positive levels 4 certified <=3 None
+adversarial independent single-bit cubes 8 positive levels 8 certified <=3 None
+adversarial independent single-bit cubes 16 positive levels 16 certified <=3 None
+adversarial independent single-bit cubes 32 positive levels 32 certified <=3 None
+adversarial independent single-bit cubes 64 positive levels 64 certified <=3 None
+connected star moment solver 11 m 20 levels 1 visits 1160 ms 0.625
+connected star moment solver 31 m 60 levels 1 visits 34280 ms 18.546
+connected star moment solver 101 m 200 levels 1 visits 1313600 ms 797.68
+blocked partition star 16 m 25 levels 1 visits 1525 ms 0.956
+blocked partition star 61 m 100 levels 1 visits 147350 ms 89.318
+blocked partition star 121 m 200 levels 1 visits 1254700 ms 763.131
+moment collision 2 moments [4, 6, 12] union 3 4
+moment collision 3 moments [8, 16, 40, 112] union 7 8
+moment collision 5 moments [32, 96, 336, 1296, 5376, 23616] union 31 32
+moment collision 7 moments [128, 512, 2304, 11264, 58752, 323072, 1857024, 11085824] union 127 128
