@@ -1,0 +1,11 @@
+3 variables, 4096 formulas, control a present: (Counter({'active': 4080, 'independent': 1928, 'semantic_translation': 1928, 'detected': 272, 'strict_reduction': 272}), None)
+4 variables, 55454 formulas, control a present: (Counter({'active': 53869, 'independent': 6859, 'semantic_translation': 6363, 'detected': 2221, 'strict_reduction': 2221}), (((5, 0), (9, 1), (6, 0), (10, 0)), [1, 1, 2, 2]))
+wide interface 3 variables 5 clauses 8 after 6 removed boundary bits 1 elapsed_ms 0.021
+wide interface 11 variables 13 clauses 40 after 30 removed boundary bits 1 elapsed_ms 0.073
+wide interface 101 variables 103 clauses 400 after 300 removed boundary bits 1 elapsed_ms 0.61
+wide interface 1001 variables 1003 clauses 4000 after 3000 removed boundary bits 1 elapsed_ms 10.975
+global random graphs verified 250
+parity chain 10 clauses 16 fixed 5 reduced clauses 4 R digits 3 D digits 3 reduce_ms 0.043
+parity chain 100 clauses 196 fixed 50 reduced clauses 49 R digits 26 D digits 32 reduce_ms 0.577
+parity chain 1000 clauses 1996 fixed 500 reduced clauses 499 R digits 256 D digits 304 reduce_ms 23.191
+parity chain 10000 clauses 19996 fixed 5000 reduced clauses 4999 R digits 2551 D digits 3014 reduce_ms 6026.053
