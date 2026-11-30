@@ -1,0 +1,19 @@
+3v: formulas 4096 distinct allowed sets 166 boundary signatures 23 signatures with distinct sets 19 largest class 20
+pair signatures (2-4 clauses) 14 ambiguous 0
+example pair collision None
+4v width2: formulas by clause count {1: 24, 2: 276, 3: 2024, 4: 10626, 5: 42504} total 55454 distinct allowed sets 4153 boundary signatures 326 ambiguous signatures 311
+positive rank-one, connected, irredundant by clause count {4: 32} signatures 4
+rank-one example signature (1, 1, 2, 2) examples [(44168, ('0X0X', '0XX0', 'X00X', 'X1X0')), (51848, ('0X0X', '0XX0', 'X10X', 'X0X0'))]
+4v pair collision ['00XX', '0X0X', 'X00X'] ['00XX', '0X0X', '0XX0'] union sizes 8 7
+chosen (1, 1, 2, 2) ('0X0X', '0XX0', 'X00X', 'X1X0')
+replacement ('XXX0', '0X0X') allowed set differs True
+external contexts verified 2000 different actual solution sets 647
+chain brute 1 variables 4 solutions 6
+chain brute 2 variables 7 solutions 18
+chain brute 3 variables 10 solutions 54
+chain brute 4 variables 13 solutions 162
+chain 1 variables 4 clauses 4 solution digits 1 duplicate digits 1 seconds 8e-06
+chain 10 variables 31 clauses 40 solution digits 6 duplicate digits 11 seconds 7e-06
+chain 100 variables 301 clauses 400 solution digits 49 duplicate digits 93 seconds 2e-05
+chain 1000 variables 3001 clauses 4000 solution digits 478 duplicate digits 907 seconds 0.000342
+chain 3333 variables 10000 clauses 13332 solution digits 1591 duplicate digits 3014 seconds 0.002169
