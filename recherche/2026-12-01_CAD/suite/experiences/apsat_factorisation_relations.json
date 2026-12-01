@@ -1,0 +1,95 @@
+{
+  "seed": 20261201,
+  "rows": [
+    {
+      "n": 4,
+      "benchmarks": 300,
+      "cuts": 11692,
+      "full_factorizations": 192,
+      "scalar_factorizations": 3814,
+      "hidden_factorizations": 3622,
+      "nontrivial_hidden": 832,
+      "positive_defects": 6660,
+      "negative_defects": 1218,
+      "gadget_tests": 300,
+      "gadget_zero_defect": 66
+    },
+    {
+      "n": 5,
+      "benchmarks": 300,
+      "cuts": 8874,
+      "full_factorizations": 101,
+      "scalar_factorizations": 2089,
+      "hidden_factorizations": 1988,
+      "nontrivial_hidden": 507,
+      "positive_defects": 5782,
+      "negative_defects": 1003,
+      "gadget_tests": 300,
+      "gadget_zero_defect": 47
+    },
+    {
+      "n": 6,
+      "benchmarks": 300,
+      "cuts": 10034,
+      "full_factorizations": 85,
+      "scalar_factorizations": 2322,
+      "hidden_factorizations": 2237,
+      "nontrivial_hidden": 548,
+      "positive_defects": 6596,
+      "negative_defects": 1116,
+      "gadget_tests": 300,
+      "gadget_zero_defect": 34
+    },
+    {
+      "n": 8,
+      "benchmarks": 300,
+      "cuts": 11246,
+      "full_factorizations": 100,
+      "scalar_factorizations": 2502,
+      "hidden_factorizations": 2402,
+      "nontrivial_hidden": 326,
+      "positive_defects": 6745,
+      "negative_defects": 1999,
+      "gadget_tests": 300,
+      "gadget_zero_defect": 38
+    },
+    {
+      "n": 10,
+      "benchmarks": 300,
+      "cuts": 9502,
+      "full_factorizations": 66,
+      "scalar_factorizations": 1776,
+      "hidden_factorizations": 1710,
+      "nontrivial_hidden": 281,
+      "positive_defects": 6067,
+      "negative_defects": 1659,
+      "gadget_tests": 300,
+      "gadget_zero_defect": 29
+    }
+  ],
+  "totals": {
+    "benchmarks": 1500,
+    "cuts": 51348,
+    "full_factorizations": 544,
+    "scalar_factorizations": 12503,
+    "hidden_factorizations": 11959,
+    "nontrivial_hidden": 2494,
+    "positive_defects": 31850,
+    "negative_defects": 6995,
+    "gadget_tests": 1500,
+    "gadget_zero_defect": 214
+  },
+  "example": {
+    "A": [
+      "00XXX"
+    ],
+    "B": [
+      "0X0XX",
+      "1X1XX"
+    ],
+    "weight_A": 8,
+    "weight_B": 16,
+    "intersection": 4
+  },
+  "errors": 0
+}

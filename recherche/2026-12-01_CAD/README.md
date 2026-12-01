@@ -1,3 +1,9 @@
+# Point de référence actuel
+
+**Lire la [synthèse générale](SYNTHESE_GENERALE.md) et le [point de reprise actuel](REPRISE_ACTUELLE.md).** Ces documents consolident les recherches jusqu'à la dualité des polarités du 1 décembre 2026. Les rapports ci-dessous restent conservés comme historique.
+
+---
+
 # APSAT — CAD et recherche fondamentale sur les doublons
 
 Archive de travail du 30 novembre au 1er décembre 2026. Suite du [carnet historique](../CARNET.md), de [STRUCTURE_DOUBLONS](../STRUCTURE_DOUBLONS.md), des [moments](../MOMENTS_MULTIPLICITE.md), de l'[équivalence numérique](../EQUIVALENCE_NUMERIQUE.md) et des [symétries](../SYMETRIES_NATIVES.md).
