@@ -10,3 +10,5 @@ Objectif maintenu par Cédric (Pecose) : découvrir une propriété universelle 
 - [Expériences](experiences/) : scripts disponibles, résultats bruts lorsqu'ils sont disponibles. Les chiffres historiques sans artefact associé sont des annonces à reproduire, non des observations vérifiées dans cette archive.
 
 Les scripts historiques sont conservés sans correction silencieuse ; ils peuvent contenir des chemins locaux, des dépendances Python et des limites expérimentales. Les conclusions doivent être relues à partir des sorties brutes. L'original Java de 2021 reste inchangé.
+
+**Archive intégrale :** [35 fichiers de scripts, résultats et notes](archive/apsat_sources_2026-12-01.tar.xz), [instructions et empreintes](archive/README.md). Cinq fichiers sont aussi consultables directement dans `experiences/`.
