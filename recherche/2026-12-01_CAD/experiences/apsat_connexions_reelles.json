@@ -1,0 +1,432 @@
+{
+  "seed": 20261201,
+  "rows": [
+    {
+      "n": 4,
+      "family": "mixed",
+      "benchmarks": 200,
+      "with_mixed": 140,
+      "with_excess": 176,
+      "B2": 5022,
+      "excess": 1908,
+      "pair_count": 2542,
+      "full": 1367,
+      "zero": 784,
+      "mixed": 391
+    },
+    {
+      "n": 4,
+      "family": "narrow",
+      "benchmarks": 200,
+      "with_mixed": 168,
+      "with_excess": 191,
+      "B2": 9062,
+      "excess": 4270,
+      "pair_count": 3765,
+      "full": 1664,
+      "mixed": 693,
+      "zero": 1408
+    },
+    {
+      "n": 4,
+      "family": "wide",
+      "benchmarks": 200,
+      "with_mixed": 11,
+      "with_excess": 90,
+      "B2": 822,
+      "excess": 152,
+      "pair_count": 776,
+      "full": 626,
+      "zero": 139,
+      "mixed": 11
+    },
+    {
+      "n": 4,
+      "family": "common",
+      "benchmarks": 200,
+      "with_mixed": 122,
+      "with_excess": 178,
+      "B2": 4109,
+      "excess": 1883,
+      "pair_count": 2834,
+      "full": 1394,
+      "zero": 1185,
+      "mixed": 255
+    },
+    {
+      "n": 4,
+      "family": "repeat",
+      "benchmarks": 200,
+      "with_mixed": 106,
+      "with_excess": 195,
+      "B2": 13577,
+      "excess": 8741,
+      "pair_count": 4299,
+      "full": 1326,
+      "zero": 2737,
+      "mixed": 236
+    },
+    {
+      "n": 5,
+      "family": "mixed",
+      "benchmarks": 200,
+      "with_mixed": 160,
+      "with_excess": 172,
+      "B2": 12513,
+      "excess": 5479,
+      "pair_count": 4068,
+      "full": 1885,
+      "mixed": 778,
+      "zero": 1405
+    },
+    {
+      "n": 5,
+      "family": "narrow",
+      "benchmarks": 200,
+      "with_mixed": 188,
+      "with_excess": 192,
+      "B2": 25927,
+      "excess": 13928,
+      "pair_count": 5917,
+      "full": 1971,
+      "mixed": 1695,
+      "zero": 2251
+    },
+    {
+      "n": 5,
+      "family": "wide",
+      "benchmarks": 200,
+      "with_mixed": 42,
+      "with_excess": 105,
+      "B2": 1521,
+      "excess": 301,
+      "pair_count": 1244,
+      "full": 969,
+      "zero": 223,
+      "mixed": 52
+    },
+    {
+      "n": 5,
+      "family": "common",
+      "benchmarks": 200,
+      "with_mixed": 153,
+      "with_excess": 180,
+      "B2": 8222,
+      "excess": 3869,
+      "pair_count": 4079,
+      "full": 1842,
+      "zero": 1652,
+      "mixed": 585
+    },
+    {
+      "n": 5,
+      "family": "repeat",
+      "benchmarks": 200,
+      "with_mixed": 110,
+      "with_excess": 198,
+      "B2": 26317,
+      "excess": 17079,
+      "pair_count": 5596,
+      "full": 1622,
+      "zero": 3624,
+      "mixed": 350
+    },
+    {
+      "n": 6,
+      "family": "mixed",
+      "benchmarks": 200,
+      "with_mixed": 161,
+      "with_excess": 174,
+      "B2": 21803,
+      "excess": 9359,
+      "pair_count": 4609,
+      "full": 2095,
+      "mixed": 1061,
+      "zero": 1453
+    },
+    {
+      "n": 6,
+      "family": "narrow",
+      "benchmarks": 200,
+      "with_mixed": 191,
+      "with_excess": 193,
+      "B2": 68348,
+      "excess": 39903,
+      "pair_count": 8551,
+      "full": 2364,
+      "mixed": 2737,
+      "zero": 3450
+    },
+    {
+      "n": 6,
+      "family": "wide",
+      "benchmarks": 200,
+      "with_mixed": 77,
+      "with_excess": 101,
+      "B2": 2490,
+      "excess": 447,
+      "pair_count": 1588,
+      "full": 1243,
+      "mixed": 140,
+      "zero": 205
+    },
+    {
+      "n": 6,
+      "family": "common",
+      "benchmarks": 200,
+      "with_mixed": 162,
+      "with_excess": 177,
+      "B2": 15383,
+      "excess": 7319,
+      "pair_count": 5080,
+      "full": 2208,
+      "zero": 1842,
+      "mixed": 1030
+    },
+    {
+      "n": 6,
+      "family": "repeat",
+      "benchmarks": 200,
+      "with_mixed": 118,
+      "with_excess": 198,
+      "B2": 50178,
+      "excess": 32846,
+      "pair_count": 6399,
+      "full": 1749,
+      "zero": 4181,
+      "mixed": 469
+    },
+    {
+      "n": 8,
+      "family": "mixed",
+      "benchmarks": 200,
+      "with_mixed": 164,
+      "with_excess": 170,
+      "B2": 68798,
+      "excess": 27605,
+      "pair_count": 5882,
+      "full": 2589,
+      "mixed": 1679,
+      "zero": 1614
+    },
+    {
+      "n": 8,
+      "family": "narrow",
+      "benchmarks": 200,
+      "with_mixed": 197,
+      "with_excess": 198,
+      "B2": 432396,
+      "excess": 279845,
+      "pair_count": 14722,
+      "full": 2910,
+      "mixed": 5825,
+      "zero": 5987
+    },
+    {
+      "n": 8,
+      "family": "wide",
+      "benchmarks": 200,
+      "with_mixed": 60,
+      "with_excess": 86,
+      "B2": 2852,
+      "excess": 353,
+      "pair_count": 1412,
+      "full": 1171,
+      "mixed": 111,
+      "zero": 130
+    },
+    {
+      "n": 8,
+      "family": "common",
+      "benchmarks": 200,
+      "with_mixed": 167,
+      "with_excess": 171,
+      "B2": 52932,
+      "excess": 24595,
+      "pair_count": 6867,
+      "full": 2775,
+      "mixed": 1745,
+      "zero": 2347
+    },
+    {
+      "n": 8,
+      "family": "repeat",
+      "benchmarks": 200,
+      "with_mixed": 138,
+      "with_excess": 199,
+      "B2": 185188,
+      "excess": 120748,
+      "pair_count": 9498,
+      "full": 2353,
+      "zero": 6363,
+      "mixed": 782
+    },
+    {
+      "n": 10,
+      "family": "mixed",
+      "benchmarks": 200,
+      "with_mixed": 162,
+      "with_excess": 169,
+      "B2": 177219,
+      "excess": 59280,
+      "pair_count": 5665,
+      "full": 2704,
+      "mixed": 1787,
+      "zero": 1174
+    },
+    {
+      "n": 10,
+      "family": "narrow",
+      "benchmarks": 200,
+      "with_mixed": 195,
+      "with_excess": 197,
+      "B2": 1729424,
+      "excess": 1128735,
+      "pair_count": 15877,
+      "full": 2843,
+      "mixed": 7264,
+      "zero": 5770
+    },
+    {
+      "n": 10,
+      "family": "wide",
+      "benchmarks": 200,
+      "with_mixed": 26,
+      "with_excess": 32,
+      "B2": 1949,
+      "excess": 72,
+      "pair_count": 775,
+      "full": 721,
+      "mixed": 38,
+      "zero": 16
+    },
+    {
+      "n": 10,
+      "family": "common",
+      "benchmarks": 200,
+      "with_mixed": 172,
+      "with_excess": 176,
+      "B2": 126398,
+      "excess": 49716,
+      "pair_count": 6278,
+      "full": 2780,
+      "mixed": 1991,
+      "zero": 1507
+    },
+    {
+      "n": 10,
+      "family": "repeat",
+      "benchmarks": 200,
+      "with_mixed": 129,
+      "with_excess": 197,
+      "B2": 523695,
+      "excess": 327689,
+      "pair_count": 7978,
+      "full": 2245,
+      "zero": 5144,
+      "mixed": 589
+    }
+  ],
+  "examples_aggregate_collision": {},
+  "labelled_collision": [
+    {
+      "clauses": [
+        "X00X0XX0",
+        "X0X0X0X0",
+        "XX00XX00",
+        "XXXX0000"
+      ],
+      "weights": [
+        [
+          16,
+          16,
+          16,
+          16
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          2
+        ]
+      ],
+      "stats": {
+        "S": 64,
+        "B2": 24,
+        "B3": 8,
+        "D": 18,
+        "excess": 6,
+        "types": {
+          "full": 3,
+          "mixed": 3
+        },
+        "max_t": 4,
+        "potential": 6,
+        "mixed_weight": 12
+      }
+    },
+    {
+      "clauses": [
+        "0XX0X00X",
+        "X0X0X0X0",
+        "XX00XX00",
+        "XXXX0000"
+      ],
+      "weights": [
+        [
+          16,
+          16,
+          16,
+          16
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          1
+        ]
+      ],
+      "stats": {
+        "S": 64,
+        "B2": 24,
+        "B3": 8,
+        "D": 17,
+        "excess": 7,
+        "types": {
+          "full": 3,
+          "mixed": 3
+        },
+        "max_t": 4,
+        "potential": 6,
+        "mixed_weight": 12
+      }
+    }
+  ],
+  "mixed_example": [
+    "0XXXX",
+    "X0XXX",
+    "XX0XX"
+  ]
+}
