@@ -1,0 +1,91 @@
+{
+  "seed": 20261201,
+  "random_cnf": [
+    {
+      "n": 4,
+      "benchmarks": 1000,
+      "coefficients_checked": 4641
+    },
+    {
+      "n": 5,
+      "benchmarks": 1000,
+      "coefficients_checked": 5389
+    },
+    {
+      "n": 6,
+      "benchmarks": 1000,
+      "coefficients_checked": 6215
+    },
+    {
+      "n": 8,
+      "benchmarks": 1000,
+      "coefficients_checked": 7655
+    },
+    {
+      "n": 10,
+      "benchmarks": 1000,
+      "coefficients_checked": 8452
+    }
+  ],
+  "graph_reduction": [
+    {
+      "original_n": 4,
+      "extended_n": 12,
+      "benchmarks": 64,
+      "min_coefficient": -16,
+      "max_coefficient": -5
+    },
+    {
+      "original_n": 5,
+      "extended_n": 15,
+      "benchmarks": 100,
+      "min_coefficient": -24,
+      "max_coefficient": -7
+    },
+    {
+      "original_n": 6,
+      "extended_n": 18,
+      "benchmarks": 20,
+      "min_coefficient": -32,
+      "max_coefficient": -11
+    }
+  ],
+  "examples": [
+    {
+      "name": "two isolated",
+      "original_n": 2,
+      "extended_n": 6,
+      "clauses": 6,
+      "coefficient": -4
+    },
+    {
+      "name": "one edge",
+      "original_n": 2,
+      "extended_n": 6,
+      "clauses": 7,
+      "coefficient": -3
+    },
+    {
+      "name": "path4",
+      "original_n": 4,
+      "extended_n": 12,
+      "clauses": 15,
+      "coefficient": -8
+    },
+    {
+      "name": "complete4",
+      "original_n": 4,
+      "extended_n": 12,
+      "clauses": 18,
+      "coefficient": -5
+    },
+    {
+      "name": "empty4",
+      "original_n": 4,
+      "extended_n": 12,
+      "clauses": 12,
+      "coefficient": -16
+    }
+  ],
+  "seconds": 1.4915198950002377
+}

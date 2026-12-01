@@ -1,0 +1,122 @@
+{
+  "seed": 202612010240,
+  "rows": [
+    {
+      "n": 4,
+      "tests": 300,
+      "assignments": 4800,
+      "patterns": 3096,
+      "nonempty_pairs": 5185,
+      "fractional_pairs": 4611,
+      "unsat": 102
+    },
+    {
+      "n": 5,
+      "tests": 300,
+      "assignments": 9600,
+      "patterns": 4133,
+      "nonempty_pairs": 4859,
+      "fractional_pairs": 4165,
+      "unsat": 47
+    },
+    {
+      "n": 6,
+      "tests": 300,
+      "assignments": 19200,
+      "patterns": 4948,
+      "nonempty_pairs": 4576,
+      "fractional_pairs": 3863,
+      "unsat": 31
+    },
+    {
+      "n": 8,
+      "tests": 300,
+      "assignments": 76800,
+      "patterns": 5830,
+      "nonempty_pairs": 3997,
+      "fractional_pairs": 3109,
+      "unsat": 12
+    },
+    {
+      "n": 10,
+      "tests": 300,
+      "assignments": 307200,
+      "patterns": 6276,
+      "nonempty_pairs": 3841,
+      "fractional_pairs": 2925,
+      "unsat": 12
+    }
+  ],
+  "reduction": {
+    "tests": 210,
+    "queries": 1642,
+    "unsat": 17,
+    "direct_tests": 36,
+    "direct_queries": 159
+  },
+  "example": {
+    "cubes": [
+      "0XXXX",
+      "X0XXX",
+      "XX0XX",
+      "XXX0X"
+    ],
+    "hist": {
+      "4": 2,
+      "3": 8,
+      "2": 12,
+      "1": 8,
+      "0": 2
+    },
+    "D": 34,
+    "P": 48,
+    "R": 2,
+    "credits": {
+      "(0, 1)": "17/3",
+      "(0, 2)": "17/3",
+      "(0, 3)": "17/3",
+      "(1, 2)": "17/3",
+      "(1, 3)": "17/3",
+      "(2, 3)": "17/3"
+    },
+    "triples": [
+      {
+        "triple": [
+          0,
+          1,
+          2
+        ],
+        "exclusive": 2,
+        "weight": 4
+      },
+      {
+        "triple": [
+          0,
+          1,
+          3
+        ],
+        "exclusive": 2,
+        "weight": 4
+      },
+      {
+        "triple": [
+          0,
+          2,
+          3
+        ],
+        "exclusive": 2,
+        "weight": 4
+      },
+      {
+        "triple": [
+          1,
+          2,
+          3
+        ],
+        "exclusive": 2,
+        "weight": 4
+      }
+    ]
+  },
+  "note": "All counting in tests is exhaustive or based on exhaustive histograms; no polynomial algorithm claimed."
+}

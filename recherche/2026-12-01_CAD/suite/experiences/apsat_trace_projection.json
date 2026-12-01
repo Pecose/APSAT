@@ -1,0 +1,112 @@
+{
+  "seed": 2026120103,
+  "benchmarks": 1500,
+  "rank_tests": 300,
+  "hard_reduction_tests": 1500,
+  "rows": [
+    {
+      "n": 4,
+      "benchmarks": 300,
+      "rank_tests": 60,
+      "consensus_cubes": 7187,
+      "consensus_larger_than_original": 103,
+      "coordinate_checks": 1200,
+      "phantom_nonzero": 171,
+      "shared_nonzero": 889,
+      "both_nonzero": 101,
+      "unchanged": 258,
+      "increase_after_projection": 81,
+      "decrease_after_projection": 861
+    },
+    {
+      "n": 5,
+      "benchmarks": 300,
+      "rank_tests": 60,
+      "consensus_cubes": 8354,
+      "consensus_larger_than_original": 75,
+      "coordinate_checks": 1500,
+      "phantom_nonzero": 229,
+      "shared_nonzero": 1071,
+      "both_nonzero": 154,
+      "unchanged": 362,
+      "increase_after_projection": 101,
+      "decrease_after_projection": 1037
+    },
+    {
+      "n": 6,
+      "benchmarks": 300,
+      "rank_tests": 60,
+      "consensus_cubes": 8870,
+      "consensus_larger_than_original": 50,
+      "coordinate_checks": 1800,
+      "phantom_nonzero": 236,
+      "shared_nonzero": 1258,
+      "both_nonzero": 163,
+      "unchanged": 477,
+      "increase_after_projection": 97,
+      "decrease_after_projection": 1226
+    },
+    {
+      "n": 8,
+      "benchmarks": 300,
+      "rank_tests": 60,
+      "consensus_cubes": 12339,
+      "consensus_larger_than_original": 38,
+      "coordinate_checks": 2400,
+      "phantom_nonzero": 384,
+      "shared_nonzero": 1796,
+      "both_nonzero": 310,
+      "unchanged": 538,
+      "increase_after_projection": 118,
+      "decrease_after_projection": 1744
+    },
+    {
+      "n": 10,
+      "benchmarks": 300,
+      "rank_tests": 60,
+      "consensus_cubes": 14524,
+      "consensus_larger_than_original": 20,
+      "coordinate_checks": 3000,
+      "phantom_nonzero": 412,
+      "shared_nonzero": 2294,
+      "both_nonzero": 344,
+      "unchanged": 641,
+      "increase_after_projection": 113,
+      "decrease_after_projection": 2246
+    }
+  ],
+  "example": {
+    "A": [
+      "00XX",
+      "0X0X",
+      "X00X"
+    ],
+    "B": [
+      "00XX",
+      "0X0X",
+      "0XX0"
+    ],
+    "D_A": 4,
+    "D_B": 5,
+    "rank_A": 2,
+    "rank_B": 2,
+    "common_L_sum": [
+      [
+        4,
+        -2,
+        -2
+      ],
+      [
+        -2,
+        4,
+        -2
+      ],
+      [
+        -2,
+        -2,
+        4
+      ]
+    ]
+  },
+  "errors": 0
+}

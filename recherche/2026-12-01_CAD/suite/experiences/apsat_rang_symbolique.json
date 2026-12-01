@@ -1,0 +1,89 @@
+{
+  "seed": 2026120103,
+  "rows": [
+    {
+      "n": 4,
+      "benchmarks": 300,
+      "assignments": 4800,
+      "patterns": 2820,
+      "matrix_entries": 30586,
+      "strict_generator_gap": 198,
+      "unsat": 167
+    },
+    {
+      "n": 5,
+      "benchmarks": 300,
+      "assignments": 9600,
+      "patterns": 3897,
+      "matrix_entries": 34437,
+      "strict_generator_gap": 209,
+      "unsat": 155
+    },
+    {
+      "n": 6,
+      "benchmarks": 300,
+      "assignments": 19200,
+      "patterns": 4549,
+      "matrix_entries": 30420,
+      "strict_generator_gap": 182,
+      "unsat": 133
+    },
+    {
+      "n": 8,
+      "benchmarks": 300,
+      "assignments": 76800,
+      "patterns": 7091,
+      "matrix_entries": 32190,
+      "strict_generator_gap": 173,
+      "unsat": 124
+    },
+    {
+      "n": 10,
+      "benchmarks": 300,
+      "assignments": 307200,
+      "patterns": 10226,
+      "matrix_entries": 30573,
+      "strict_generator_gap": 168,
+      "unsat": 115
+    }
+  ],
+  "reduction_checks": 300,
+  "examples": {
+    "disjoint": {
+      "D": 0,
+      "R": 0,
+      "max_pointwise_rank": 0,
+      "active_generators": 0,
+      "patterns": 2,
+      "matrix_entries": 4,
+      "assignments": 32
+    },
+    "identical": {
+      "D": 16,
+      "R": 16,
+      "max_pointwise_rank": 1,
+      "active_generators": 1,
+      "patterns": 2,
+      "matrix_entries": 4,
+      "assignments": 32
+    },
+    "all_equal": {
+      "D": 224,
+      "R": 0,
+      "max_pointwise_rank": 7,
+      "active_generators": 7,
+      "patterns": 1,
+      "matrix_entries": 64,
+      "assignments": 32
+    },
+    "order_dependent_generators": {
+      "D": 16,
+      "R": 0,
+      "max_pointwise_rank": 1,
+      "active_generators": 2,
+      "patterns": 4,
+      "matrix_entries": 9,
+      "assignments": 32
+    }
+  }
+}

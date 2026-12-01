@@ -1,0 +1,129 @@
+{
+  "seed": 20261201,
+  "rows": [
+    {
+      "n": 4,
+      "benchmarks": 300,
+      "unsat": 76,
+      "max_vertices": 36,
+      "max_recursion_states": 172,
+      "cover_checks": 30,
+      "errors": 0
+    },
+    {
+      "n": 5,
+      "benchmarks": 300,
+      "unsat": 72,
+      "max_vertices": 44,
+      "max_recursion_states": 355,
+      "cover_checks": 30,
+      "errors": 0
+    },
+    {
+      "n": 6,
+      "benchmarks": 300,
+      "unsat": 69,
+      "max_vertices": 52,
+      "max_recursion_states": 859,
+      "cover_checks": 30,
+      "errors": 0
+    },
+    {
+      "n": 8,
+      "benchmarks": 300,
+      "unsat": 73,
+      "max_vertices": 68,
+      "max_recursion_states": 4220,
+      "cover_checks": 0,
+      "errors": 0
+    },
+    {
+      "n": 10,
+      "benchmarks": 300,
+      "unsat": 62,
+      "max_vertices": 84,
+      "max_recursion_states": 19244,
+      "cover_checks": 0,
+      "errors": 0
+    }
+  ],
+  "examples": [
+    {
+      "n": 5,
+      "cubes": [
+        "00XXX",
+        "0X0XX",
+        "X00XX"
+      ],
+      "even": 440,
+      "odd": 424,
+      "R": 16,
+      "D": 8,
+      "S": 24
+    },
+    {
+      "n": 5,
+      "cubes": [
+        "0XXXX",
+        "1XXXX"
+      ],
+      "even": 256,
+      "odd": 256,
+      "R": 0,
+      "D": 0,
+      "S": 32
+    },
+    {
+      "n": 5,
+      "cubes": [
+        "00XXX",
+        "00XXX"
+      ],
+      "even": 492,
+      "odd": 468,
+      "R": 24,
+      "D": 8,
+      "S": 16
+    },
+    {
+      "n": 5,
+      "cubes": [],
+      "even": 528,
+      "odd": 496,
+      "R": 32,
+      "D": 0,
+      "S": 0
+    },
+    {
+      "n": 5,
+      "cubes": [
+        "XXXXX"
+      ],
+      "even": 0,
+      "odd": 0,
+      "R": 0,
+      "D": 0,
+      "S": 32
+    },
+    {
+      "n": 0,
+      "cubes": [],
+      "even": 1,
+      "odd": 0,
+      "R": 1,
+      "D": 0,
+      "S": 0
+    },
+    {
+      "n": 0,
+      "cubes": [
+        ""
+      ],
+      "even": 0,
+      "odd": 0,
+      "R": 0,
+      "D": 0,
+      "S": 1
+    }
+  ]
+}

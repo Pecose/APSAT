@@ -1,0 +1,114 @@
+{
+  "seed": 2026120104,
+  "truth_tables": 16,
+  "rows": [
+    {
+      "n": 4,
+      "benchmarks": 300,
+      "independent_embeddings": 300,
+      "both_positive": 231,
+      "faces": 7200,
+      "coordinate_pairs": 1800,
+      "checkerboard_faces": 6,
+      "pairs_with_defect": 4,
+      "checkerboard_reductions": 300
+    },
+    {
+      "n": 5,
+      "benchmarks": 300,
+      "independent_embeddings": 300,
+      "both_positive": 246,
+      "faces": 24000,
+      "coordinate_pairs": 3000,
+      "checkerboard_faces": 34,
+      "pairs_with_defect": 31,
+      "checkerboard_reductions": 300
+    },
+    {
+      "n": 6,
+      "benchmarks": 300,
+      "independent_embeddings": 300,
+      "both_positive": 217,
+      "faces": 72000,
+      "coordinate_pairs": 4500,
+      "checkerboard_faces": 86,
+      "pairs_with_defect": 57,
+      "checkerboard_reductions": 300
+    },
+    {
+      "n": 8,
+      "benchmarks": 300,
+      "independent_embeddings": 300,
+      "both_positive": 220,
+      "faces": 537600,
+      "coordinate_pairs": 8400,
+      "checkerboard_faces": 301,
+      "pairs_with_defect": 124,
+      "checkerboard_reductions": 300
+    },
+    {
+      "n": 10,
+      "benchmarks": 300,
+      "independent_embeddings": 300,
+      "both_positive": 231,
+      "faces": 3456000,
+      "coordinate_pairs": 13500,
+      "checkerboard_faces": 601,
+      "pairs_with_defect": 183,
+      "checkerboard_reductions": 300
+    }
+  ],
+  "totals": {
+    "benchmarks": 1500,
+    "independent_embeddings": 1500,
+    "both_positive": 1145,
+    "faces": 4096800,
+    "coordinate_pairs": 31200,
+    "checkerboard_faces": 1028,
+    "pairs_with_defect": 399,
+    "checkerboard_reductions": 1500
+  },
+  "examples": [
+    {
+      "F": "A",
+      "G": "A",
+      "D_F": 4,
+      "D_G": 4,
+      "D_P": 16,
+      "D_C": 4,
+      "W": 12,
+      "D_original": 8
+    },
+    {
+      "F": "A",
+      "G": "B",
+      "D_F": 4,
+      "D_G": 5,
+      "D_P": 16,
+      "D_C": 5,
+      "W": 12,
+      "D_original": 9
+    },
+    {
+      "F": "B",
+      "G": "A",
+      "D_F": 5,
+      "D_G": 4,
+      "D_P": 17,
+      "D_C": 4,
+      "W": 12,
+      "D_original": 9
+    },
+    {
+      "F": "B",
+      "G": "B",
+      "D_F": 5,
+      "D_G": 5,
+      "D_P": 17,
+      "D_C": 5,
+      "W": 12,
+      "D_original": 10
+    }
+  ],
+  "errors": 0
+}
